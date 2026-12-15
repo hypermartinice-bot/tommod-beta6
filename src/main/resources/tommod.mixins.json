@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.tommod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ItemInHandRendererMixin", "LocalPlayerMixin", "MultiPlayerGameModeMixin", "KeyboardHandlerMixin", "GuiGraphicsMixin", "ClientPacketListenerMixin", "ModelPartMixin", "HumanoidModelMixin", "LivingEntityRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
